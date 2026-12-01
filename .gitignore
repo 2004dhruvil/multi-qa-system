@@ -4,10 +4,13 @@ backend/.env
 frontend/.env
 
 # Python
+venv/
+.venv/
 backend/venv/
 **/__pycache__/
 *.py[cod]
 .pytest_cache/
+*.log
 
 # Uploaded documents and generated search indexes
 backend/uploads/

@@ -8,7 +8,7 @@ cd /d "%~dp0backend"
 
 if not exist "venv" (
     echo [1/4] Creating virtual environment...
-    py -3.11 -m venv venv
+    py -3.11 -m venv venv 2>nul || python -m venv venv
     echo Done.
 ) else (
     echo [1/4] Virtual environment already exists.
